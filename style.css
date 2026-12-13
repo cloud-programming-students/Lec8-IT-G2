@@ -20,4 +20,12 @@
   background-color: blueviolet;
 }
 
+#headerNav{
+  text-align: center;
+}
+#headerNav a{
+  padding: 0 20;
+  text-decoration: none;
+}
+
 
